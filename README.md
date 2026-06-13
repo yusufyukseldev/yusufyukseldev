@@ -14,7 +14,8 @@ I’m a **Computer Engineering student** at Çanakkale 18 Mart University and a 
 - **Interests:** AI, system design, cybersecurity, space engineering  
 
 ## 📂 Projects
-- [Efas](https://github.com/yusufyukseldev/EFAS)
+* **[EFAS (TimeIsMoney)](https://github.com/yusufyukseldev/EFAS))** — A data-driven desktop application for corporate financial tracking and ROI (Return on Investment) analysis. It calculates the break-even point for planned investments based on average personnel costs and visualizes the required time-savings for profitability.
+  * **Tech Stack:** C#, .NET, SQLite, Dapper (Micro-ORM), LiveCharts
 
 ## 📫 Contact
 - Linkedin: [Yusuf Yüksel](https://www.linkedin.com/in/yusufyukseldev)
