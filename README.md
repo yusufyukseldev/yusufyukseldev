@@ -3,7 +3,7 @@
 I’m a **Computer Engineering student** at Çanakkale 18 Mart University and a developer who loves building creative solutions in software, AI, and system design.
 
 ## 🚀 About Me
-- 🎓 3rd year Computer Engineering student  
+- 🎓 4th year Computer Engineering student  
 - 💻 Interested in **AI, backend, cybersecurity, and software architecture**
 - 🌌 Big fan of space technologies and philosophy  
 - 🔧 Always learning, building, and experimenting  
